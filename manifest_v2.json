@@ -1,0 +1,57 @@
+{
+  "item": {
+    "id": "979830726583",
+    "restype": "watchface",
+    "name": "「蓝调」- 音乐控制",
+    "description": "克莱因蓝撞纯白画廊留白，高对比衬线时钟搭配利落播放控制，抬腕即可直接控制 Azki Music 播放，让日常听歌更从容。",
+    "preview": [
+      "media/Frame 3 - 副本.png",
+      "media/Frame 6.png",
+      "media/Frame 7.png"
+    ],
+    "icon": "media/Frame 5.webp",
+    "cover": "media/Frame 3.png",
+    "author": [
+      {
+        "name": "chihuan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 10.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 10.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 10P.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 11.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 11.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/「蓝调」- 音乐控制 - 9P.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
